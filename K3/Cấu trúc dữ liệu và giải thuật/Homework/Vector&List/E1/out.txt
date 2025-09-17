@@ -1,0 +1,5 @@
+Begin: -1
+End: 5
+It array: -1 -2 3 -4 5 
+Auto it array: -1 -2 3 -4 5 
+Reverse array: 5 -4 3 -2 -1 

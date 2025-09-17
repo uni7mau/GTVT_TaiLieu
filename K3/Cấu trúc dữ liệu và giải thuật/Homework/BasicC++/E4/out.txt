@@ -1,0 +1,1 @@
+So khong phai max, min la: 23

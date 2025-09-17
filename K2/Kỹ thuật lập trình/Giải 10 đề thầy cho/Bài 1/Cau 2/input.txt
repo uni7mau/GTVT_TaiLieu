@@ -1,0 +1,14 @@
+4
+A B C
+Hoang Nam
+2022
+B A C
+Nguyen Tram
+2019
+C B A
+RAKAN
+1990
+A C B
+XAYAH
+2014
+C B A

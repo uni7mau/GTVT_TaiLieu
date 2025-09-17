@@ -1,0 +1,7 @@
+[INFO] Ma tran vua nhap:
+[1] [0] [3] 
+[4] [5] [0] 
+[0] [0] [0] 
+Trung binh cong cac so duoi duong cheo phu la: 0.00
+Khong la ma tran tam giac tren
+La ma tran thua

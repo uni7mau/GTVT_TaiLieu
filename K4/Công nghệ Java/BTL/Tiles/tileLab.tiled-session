@@ -1,0 +1,104 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/tilemap.tmx",
+    "expandedProjectPaths": [
+        "Tiled",
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile"
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "": {
+            "scaleInDock": 1
+        },
+        "#dungeon_tiles_formatted_v2": {
+            "scaleInDock": 1.25
+        },
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/tilemap.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 453.33333333333337,
+                "y": 400.33333333333337
+            }
+        },
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/tilemap.tmx#dungeon_tiles_formatted_v2": {
+            "scaleInDock": 3
+        },
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/tilemap.xml": {
+            "scale": 1.5,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 704,
+                "y": 494.33333333333337
+            }
+        },
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/tilemap.xml#dungeon_tiles_formatted_v2": {
+            "scaleInDock": 1
+        },
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/tilemap2.xml": {
+            "scale": 1.5,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 355.33333333333337,
+                "y": 388.33333333333337
+            }
+        },
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/tilemap2.xml#dungeon_tiles_formatted_v2": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "C:/Users/hoang/yt-java-game/game-decay/src/main/resources/tile/tilemap.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 412,
+                "y": 365.66666666666663
+            }
+        },
+        "C:/Users/hoang/yt-java-game/game-decay/src/main/resources/tile/tilemap.tmx#dungeon_tiles_formatted_v2": {
+            "scaleInDock": 1
+        },
+        "Tiled/sampleMap.tmx": {
+            "scale": 2.71826171875,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 256.0459852703431,
+                "y": 159.84479971259208
+            }
+        },
+        "Tiled/sampleSheet.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        }
+    },
+    "last.exportedFilePath": "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile",
+    "last.imagePath": "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile",
+    "map.height": 50,
+    "map.lastUsedExportFilter": "Tiled map files (*.tmx *.xml)",
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 50,
+    "openFiles": [
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/tilemap.xml",
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/tilemap2.xml",
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/tilemap.tmx"
+    ],
+    "project": "tileLab.tiled-project",
+    "recentFiles": [
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/tilemap.xml",
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/tilemap2.xml",
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/tilemap.tmx",
+        "C:/Users/hoang/yt-java-game/game-decay/src/main/resources/tile/tilemap.tmx",
+        "Tiled/sampleMap.tmx",
+        "Tiled/sampleSheet.tsx"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}

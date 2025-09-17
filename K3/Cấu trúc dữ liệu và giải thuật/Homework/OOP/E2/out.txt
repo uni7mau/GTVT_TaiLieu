@@ -1,0 +1,3 @@
+Toa do diem 1: (4.3,5)
+Toa do diem 2: (1,2.4)
+Khoang cach tu diem 1 toi diem 2: 4.20119

@@ -1,0 +1,146 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/DungeonMap.xml",
+    "expandedProjectPaths": [
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile",
+        "."
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "": {
+            "scaleInDock": 1
+        },
+        "BasicGreen.tsx": {
+            "scaleInDock": 3,
+            "scaleInEditor": 1
+        },
+        "C:/Users/hoang/TreasureHunting/IdeaProjects/SavingPrivateDan/res/tile/MainTileMap.png": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/DungeonMap.xml": {
+            "scale": 2,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 406,
+                "y": 103.75
+            }
+        },
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/DungeonMap.xml#OverTileMap": {
+            "scaleInDock": 1
+        },
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/GraveMaze.xml": {
+            "scale": 2,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 386,
+                "y": 413.25
+            }
+        },
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/GraveMaze.xml#OverTileMap": {
+            "scaleInDock": 3
+        },
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/MainTileMap.tmx": {
+            "scale": 0.5,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 1055,
+                "y": 681
+            }
+        },
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/MainTileMap.tmx#dungeon_tiles_formatted_v2": {
+            "scaleInDock": 1
+        },
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/MainTileMap.xml": {
+            "scale": 2,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 1676.75,
+                "y": 469.25
+            }
+        },
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/MainTileMap.xml#MainTileMap": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/MainTileMap.xml#MainTilemap": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1.5,
+            "scaleInEditor": 1
+        },
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/MainTileMap.xml#dungeon_tiles_formatted_v2": {
+            "scaleInDock": 1
+        },
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/MainTilemap.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/tilemap2.xml": {
+            "scale": 5.5,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 313.72727272727275,
+                "y": 192.8181818181818
+            }
+        },
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/tilemap2.xml#dungeon_tiles_formatted_v2": {
+            "scaleInDock": 2
+        },
+        "DunegonTileSet.tsx": {
+            "scaleInDock": 2,
+            "scaleInEditor": 1
+        },
+        "IceSet.tsx": {
+            "scaleInDock": 5.5,
+            "scaleInEditor": 1
+        },
+        "MainTilemap.tsx": {
+            "scaleInDock": 1.5,
+            "scaleInEditor": 1
+        },
+        "dungeon_tiles_formatted_v2.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        }
+    },
+    "last.exportedFilePath": "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile",
+    "last.externalTilesetPath": "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile",
+    "last.imagePath": "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile",
+    "map.fixedSize": true,
+    "map.height": 500,
+    "map.lastUsedExportFilter": "All Files (*)",
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 500,
+    "openFiles": [
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/DungeonMap.xml",
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/GraveMaze.xml"
+    ],
+    "project": "untitled.tiled-project",
+    "recentFiles": [
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/GraveMaze.xml",
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/DungeonMap.xml",
+        "BasicGreen.tsx",
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/MainTilemap.tsx",
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/MainTileMap.tmx",
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/MainTileMap.xml",
+        "C:/Users/hoang/TreasureHunting/src/com/treasurehunting/assets/tile/tilemap2.xml",
+        "MainTilemap.tsx",
+        "dungeon_tiles_formatted_v2.tsx",
+        "DunegonTileSet.tsx",
+        "IceSet.tsx"
+    ],
+    "tileset.embedInMap": false,
+    "tileset.lastUsedFilter": "All Files (*)",
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    },
+    "tileset.type": 0
+}

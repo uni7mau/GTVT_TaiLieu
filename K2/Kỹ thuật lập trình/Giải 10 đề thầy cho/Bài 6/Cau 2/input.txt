@@ -1,0 +1,19 @@
+6
+Hoang Nam
+10
+A
+Unicorn
+9.0
+B
+CCC
+4.0
+C
+DDDD
+6.3
+D
+A B C D
+8.5
+B
+B C DA
+2.4
+A
